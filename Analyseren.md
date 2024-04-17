@@ -52,3 +52,22 @@ Er zijn 4 belangrijke metingen (vitals):
 Het is belangrijk om te streven naar deze doelen om ervoor te zorgen dat je website snel, gebruiksvriendelijk en stabiel is voor de meeste gebruikers.
 
 https://www.speak.nl/nieuws/google-core-web-vitals-optimaliseren
+
+***
+## Render tree construction en user experience
+De render tree construction is het proces waarbij de browser de HTML en CSS code van een webpagina analyseert en omzet un de visuele elementen zie je ziet wanneer je de pagina bekijkt. Denk aan de tekst, afbeeldingen,knoppen en andere elementen die je op een website ziet. 
+
+Een efficiente render tree construction is belangrijk omdat het bijdraagt aan een snelere laadtijd van de pagina en een soepelere gebruikerservaring. Als de rednerboom snel en effcient wordt opgebouwd, kan de pagina sneller worden weergegeven,wat de gebruikerservaring verbetert.
+
+##  Verbeteren van de render tree construction
+Om de RTC te verbeteren en de performance van de website te optimaliseren, kan je een paar dingen doen:
+
+### Verbteren van prestaties in de core functionality met code:
+Om de peformance van de core functionality van je website te verbeteren, kun je verschillende technieken gebruiken:
+
+1. Lazy loading: Als je veel afbeeldingen op je website hebt, kun je lazy loading implementeren. Dit betekent dat afbeeldingen pas worden geladen wanneer ze zichtbaar worden in het zichtbare deel van de pagina, waardoor de laadtijd van de pagina wordt verkort.
+
+2. Code splitting: Als je een groot JavaScript bestand hebt, kun je overwegen om de code te splitsen in kleinere modules. Zo wordt alleen de code geladen die nodig is voor de huidige pagina, waardoor de laadtijd van de website wordt verkort.
+
+3. Caching: Gebruik caching om veelgebruikte bronnen zoals css bestanden, JS bestanden en afbeeldingen op te slaan in de browser van de gebruiker. Op deze manier hoeven deze bronnen niet telkens opnieuw te worden gedownload bij elk bezoek aan de website, wat de laadtijd kan verkorten.
+
