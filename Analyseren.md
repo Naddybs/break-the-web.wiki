@@ -22,3 +22,27 @@ Usability in het web gaat over hoe gemakkelijk een webapplicatie kan worden gebr
 ### Waarom is usability belangrijk?
 Usability is belangrijk omdat het direct van invloed is op de ervaring van de gebruiker. Een website met goede usability maakt het gemakkelijk voor gebruikers om te vinden wat ze nodig hebben, waardoor ze tevreden zijn en meer geneigd zijn om terug te komen. Het gaat allemaal om de indruk die je website uiteindelijk achterlaat op de gebruiker en de impact die het heeft.
 
+
+***
+
+## Performance en toegankelijkheid
+Performance in het web gaat over hoe snel een website laadt en reageert op de interacties van gebruikers. Het omvat verschillende aspecten, zoals laadtijden, reactiesnelheid en de gehele responsiveness van je website. Gebruikers kunnen afhaken als een website te langzaam is. Snelle laadtijden zorgen dus voor een betere gebruikerservaring en kunnen zelfs van invloed zijn op de ranking van de website in zoekmachines.
+
+Een goede performance is niet alleen belangrijk voor de gebruikerservaring, maar ook voor de toegankelijkheid van een website. Snelle laadtijden zijn vooral belangrijk voor gebruikers met oudere apparaten. Bovendien kunnen trage websites problematisch zijn voor gebruikers met een beperkte mobiliteit of di afhankelijk zijn van hulpmiddelen voor toegankelijkheid. Door te zorgen voor een snelle en responsieve website wordt de toegankelijkheid verbeterd en bereik je een grotere groep gebruikers.
+
+
+***
+
+## Core web vitals en hun rol in de user experience
+https://web.dev/articles/vitals
+Core web vitals zijn een set van specifieke gebruikersgerichte performance indicatoren die door google zijn gedefinieerd, en die de gebruikerservaring van een website meten. Het zijn dus eigenlijk metingen die laten zien hoe snel een website laadt, hoe snel je ermee kunt werken en hoe stabiel de pagina is tijdens het gebruik.
+
+Er zijn 3 belangrijke metingen (vitals):
+`1. Largest Contentful Paint (LCP):` Dit meet hoe snel de belangrijkste inhoud van een pagina laadt. Het moet binnen 2.5 seconden gebeuren voor een goede gebruikerservaring.
+
+`2. Interaction to Next Paint(INP):` Dit meet hoe snel je met de pagina kunt interacteren, zoals klikken op knoppen. Het moet binnen 200 milliseconden gebeuren voor een goede gebruikerservaring.
+
+`3. Cumulative Layout Shift(CLS):` Dit meet hoe stabiel de pagina is tijdens het gebruik, bijvoorbeeld of knoppen verschuiven terwijl je erop klikt. Het moet zo laag mogelijk zijn, 0.1 of minder.
+
+Het is belangrijk om te streven naar deze doelen om ervoor te zorgen dat je website snel, gebruiksvriendelijk en stabiel is voor de meeste gebruikers.
+
