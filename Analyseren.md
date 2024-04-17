@@ -8,7 +8,7 @@ Usability in het web gaat over hoe gemakkelijk een webapplicatie kan worden gebr
 
 [Lees hier meer over de principes van web-usability](https://99designs.com/blog/web-digital/website-usability-principles/)
 
-1.` Availability:` Availibility oftewel bescjikbaarheid, gaat over hoe gemakkelijk het is om toegang te krijgen tot je website. Dit kan worden beinvloed door de webhosting die je gebruikt en hoe goed je website werkt op verschillende apparaten.
+`1. Availability:` Availibility oftewel bescjikbaarheid, gaat over hoe gemakkelijk het is om toegang te krijgen tot je website. Dit kan worden beinvloed door de webhosting die je gebruikt en hoe goed je website werkt op verschillende apparaten.
 
 2. `Clarity:` Clarity oftewel duidelijkheid, is belangrijk voor de bruikbaarheid van een website. Als de vormgeving van je website bezoekers afleidt of in de war brengt, zullen ze moeite hebben om te vinden wat ze zoeken. Houdt het dus simpel en zo duidelijk mogelijk. 
 
