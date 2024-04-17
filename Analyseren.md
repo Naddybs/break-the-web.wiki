@@ -39,6 +39,8 @@ Core web vitals zijn een set van specifieke gebruikersgerichte performance indic
 
 Er zijn 4 belangrijke metingen (vitals):
 
+<img width="707" alt="Schermafbeelding 2024-04-17 om 17 36 29" src="https://github.com/Naddybs/break-the-web/assets/144009698/2f47ae62-196b-40d4-b737-8672f9b621bd">
+
 `1. Largest Contentful Paint (LCP):` Dit meet hoe snel de belangrijkste inhoud van een pagina laadt. Het moet binnen 2.5 seconden gebeuren voor een goede gebruikerservaring.
 
 `2. Interaction to Next Paint(INP):` Dit meet hoe snel je met de pagina kunt interacteren, zoals klikken op knoppen. Het moet binnen 200 milliseconden gebeuren voor een goede gebruikerservaring.
@@ -49,3 +51,4 @@ Er zijn 4 belangrijke metingen (vitals):
 
 Het is belangrijk om te streven naar deze doelen om ervoor te zorgen dat je website snel, gebruiksvriendelijk en stabiel is voor de meeste gebruikers.
 
+https://www.speak.nl/nieuws/google-core-web-vitals-optimaliseren
