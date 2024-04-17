@@ -3,7 +3,7 @@
 ## Wat is usability in het web?
 Usability in het web gaat over hoe gemakkelijk een webapplicatie kan worden gebruikt door gebruikers. Het omvat verschillende aspecten, zoals de bruikbaarheid van de interface, de navigatie op de website, de duidelijkheid van de inhoud en de snelheid waarmee de pagina's laden. Kortom, het gaat er eigenlijk om dat gebruikers zonder problemen kunnen vinden wat ze zoeken en acties kunnen uitvoeren.
 
-### <details> De 5 principes van web usability
+<details> <summary>### De 5 principes van web usability</summary>
 [Lees hier meer over de principes van web-usability](https://99designs.com/blog/web-digital/website-usability-principles/)
 1. Availability: Availibility oftewel bescjikbaarheid, gaat over hoe gemakkelijk het is om toegang te krijgen tot je website. Dit kan worden beinvloed door de webhosting die je gebruikt en hoe goed je website werkt op verschillende apparaten.
 
