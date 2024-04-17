@@ -43,11 +43,11 @@ Er zijn 4 belangrijke metingen (vitals):
 
 `1. Largest Contentful Paint (LCP):` Dit meet hoe snel de belangrijkste inhoud van een pagina laadt. Het moet binnen 2.5 seconden gebeuren voor een goede gebruikerservaring.
 
-`2. Interaction to Next Paint(INP):` Dit meet hoe snel je met de pagina kunt interacteren, zoals klikken op knoppen. Het moet binnen 200 milliseconden gebeuren voor een goede gebruikerservaring.
+`2. Cumulative Layout Shift(CLS):` Dit meet hoe stabiel de pagina is tijdens het gebruik, bijvoorbeeld of knoppen verschuiven terwijl je erop klikt. Het moet zo laag mogelijk zijn, 0.1 of minder.
 
-`3. Cumulative Layout Shift(CLS):` Dit meet hoe stabiel de pagina is tijdens het gebruik, bijvoorbeeld of knoppen verschuiven terwijl je erop klikt. Het moet zo laag mogelijk zijn, 0.1 of minder.
+`3. First Input Delay (FID):` Dit meet de interactiviteit van een website. Dit betekent hoe snel de website reageert wanneer een gebruiker voor het eerst probeert te interacteren. Bijvoorbeeld door een formulier in te vullen. Het moet minder dan 100 milliseconden zijn voor een goede gebruikerservaring.
 
-`4. First Input Delay (FID):` Dit meet de interactiviteit van een website. Dit betekent hoe snel de website reageert wanneer een gebruiker voor het eerst probeert te interacteren. Bijvoorbeeld door een formulier in te vullen. Het moet minder dan 100 milliseconden zijn voor een goede gebruikerservaring.
+`4. Interaction to Next Paint(INP):` Dit meet hoe snel je met de pagina kunt interacteren, zoals klikken op knoppen. Het moet binnen 200 milliseconden gebeuren voor een goede gebruikerservaring.
 
 Het is belangrijk om te streven naar deze doelen om ervoor te zorgen dat je website snel, gebruiksvriendelijk en stabiel is voor de meeste gebruikers.
 
