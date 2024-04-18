@@ -57,22 +57,41 @@ _Om de performance van beide te verbeteren kunnen er een paar stappen worden ond
 ### Een paar punten hiervan geanalyseerd met mogelijke oplossingen:
 Er zijn een paar punten weergegeven die aangeven wat er precies verkeerd is gegaan. Hierbij ga ik analyseren wat pinterest kan doen om de perfomance te verbeteren.
 
-`**JS uitvoeringstijd verkorten:**` De JS code duurde te lang om uitgevoerd te worden, dit vertraagt de laadtijd van de pagina. Dit kan verbeterd worden door de `JS code te verbeteren en onnodige functies te verwijderen`.
+`**JS uitvoeringstijd verkorten:**` 
 
-`**Afbeelding LCP vooraf laden:** `Laad belangrijke afbeeldingen (heros, grote visuals) eerder om de laadtijd van de pagina te verkorten. Zo kunnen gebruikers de belangrijkste` visuele inhoud sneller zien` wanneer ze de pagina openen.
+De JS code duurde te lang om uitgevoerd te worden, dit vertraagt de laadtijd van de pagina. Dit kan verbeterd worden door de JS code te verbeteren en onnodige functies te verwijderen.
 
-`**Geef afbeeldingen het juiste formaat:** `Lever afbeeldingen met het j`uiste formaat` om mobiele data te besparen en de laadtijd te verbeteren.
+`**Afbeelding LCP vooraf laden:** `
 
-`**Lever afbeeldingen in moderne indelingen:** ``Moderne afbeeldingsindelingen, zoals webP`, bieden betere kwaliteit dan oudere indelingen zoals JPEG of PNG. Door dit te doen kan de bestandgrootte worden verkleind en word dus de laadtijd van de pagina verbeterd.
+Laad belangrijke afbeeldingen (heros, grote visuals) eerder om de laadtijd van de pagina te verkorten. Zo kunnen gebruikers de belangrijkste visuele inhoud sneller zien wanneer ze de pagina openen.
 
-`**Voorkom dat verouderde JS wordt geleverd aan moderne browsers:**` Verwijder onnodige JS code voor een snellere laadtijd.
+`**Geef afbeeldingen het juiste formaat:** `
 
-`**Lever statische items met een efficiente cachebeleid:**` Statische bronnen zoals CSS, JS bestanden en afbeeldingen kunnen worden gecachet in de browser van de gebruiker. Hierdoor hoeven de bronnen niet steeds opnieuw te worden gedownload bij elk bezoek aan de website, wat de laadtijd kan verkorten.
+Lever afbeeldingen met het juiste formaat om mobiele data te besparen en de laadtijd te verbeteren.
+
+`**Lever afbeeldingen in moderne indelingen:** 
+
+Moderne afbeeldingsindelingen, zoals webP, bieden betere kwaliteit dan oudere indelingen zoals JPEG of PNG. Door dit te doen kan de bestandgrootte worden verkleind en word dus de laadtijd van de pagina verbeterd.
+
+`**Voorkom dat verouderde JS wordt geleverd aan moderne browsers:**`
+
+Verwijder onnodige JS code voor een snellere laadtijd.
+
+`**Lever statische items met een efficiente cachebeleid:**`
+
+Statische bronnen zoals CSS, JS bestanden en afbeeldingen kunnen worden gecachet in de browser van de gebruiker. Hierdoor hoeven de bronnen niet steeds opnieuw te worden gedownload bij elk bezoek aan de website, wat de laadtijd kan verkorten.
 * Stel dus een cachebeleid in om de statische items snel te kunnen laden vanuit de cache van de browser.
 
-`**Laad afbeeldingen die niet in beeld zijn nog niet:** `Door alleen afbeeldingen te laden die momenteel zichtbaar zijn voor de gebruiker, voorkom je onnodig dataverbruik en belasting van de server, wat de laadtijd van de pagina verbeterd. * Dit kan je verbeteren met `lazyloading`, hieroor worden de afbeeldingen dus pas geladen wanneer ze nodig zijn.
+`**Laad afbeeldingen die niet in beeld zijn nog niet:** `
 
-`**Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van webfonts:** `De tekst op de pagina moet zichtbaar blijven, ook tijdens het laden van de webfonts. Door ervoor te zorgen dat de standaard lettertypen tijdelijk wordt weergegeven totdat de webfonts zijn geladen, blijft de tekst leesbar en verbeter je de gebruikerservaring. 
+Door alleen afbeeldingen te laden die momenteel zichtbaar zijn voor de gebruiker, voorkom je onnodig dataverbruik en belasting van de server, wat de laadtijd van de pagina verbeterd. 
+
+* Dit kan je verbeteren met lazyloading, hieroor worden de afbeeldingen dus pas geladen wanneer ze nodig zijn.
+
+`**Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van webfonts:** `
+
+De tekst op de pagina moet zichtbaar blijven, ook tijdens het laden van de webfonts. Door ervoor te zorgen dat de standaard lettertypen tijdelijk wordt weergegeven totdat de webfonts zijn geladen, blijft de tekst leesbar en verbeter je de gebruikerservaring. 
+
 * Dit kan je bereiken met `de CSS functie "font-display"`, dit bepaalt hoe webfonts worden weergegeven en zich gedragen tijdens het laden. Door deze functie te gebruiken met `de waarde "swap"` zorg je er dan voor dat de standaardlettertype tijdelijk wordt weergegeven tot de webfonts worden geladen.
 
 
