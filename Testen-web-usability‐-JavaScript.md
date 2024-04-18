@@ -8,7 +8,7 @@ JS is een programeertaal die vaak wordt gebruikt om interactieve elementen en fu
 
 Hier heb ik het al eerder over gehad tijdens mijn performance test. Door lazy loading te implementeren kan je ervoor zorgen dat afbeeldingen en andere bronnen alleen worden geladen wanneer ze nodig zijn, om de laadtijd van je pagina te versnellen.
 
-* ** Interactieve elementen;** 
+* **Interactieve elementen:**
 
 Het gebruik van interactieve elementen waardoor gebruikers meer betrokken zijn met de inhoud van je website, en meer controle hebben over de inhoud.
 
