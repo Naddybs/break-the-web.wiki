@@ -17,3 +17,14 @@ Het gebruik van interactieve elementen waardoor gebruikers meer betrokken zijn m
 Met js kan je form validation uitvoeren. Hierdoor kunne gebruikers direct feedback ontvangen over de juistheid van hun invoer en fouten kunnen corrigeren voordat ze het verzenden.
 </details>
 
+***
+## Testen JS functionaliteit op Pinterest
+Voor mijn test heb ik JS uitgeschakeld in de instellingen van mijn webbrowser en de website Pinterest bezocht. Hierdoor wilde ik zien hoe Pinterest en zijn functionaliteiten zouden reageren zonder JavaScript.
+
+### Resultaten
+Toen JS was uitgeschakeld, merkte ik op dat de hele site niet werd weergegeven. Belangrijke functionaliteiten zoals het scrollen door pins, het openen van afbeeldingen en het gebruik van de zoekfunctie waren niet beschikbaar. Dit kan komen doordat Pinterest sterk afhankelijk is van JS voor het laden van inhoud en het mogelijk maken van interactieve elementen.
+
+### Conclusie
+Het uitschakelen van JS had grote impact op de functionaliteit en gebruikerservaring van Pinterest. Dit benadrukt hoe belangrijk het is om alternatieve oplossingen te bedenken voor gebruikers die JS hebben uitgeschakeld of geblokkeerd.
+* Hierom is progressive enhancement super belangrijk en moet je kijken naar een breder publiek en er voor proberen te zorgen dat ten minste de basis functionaliteiten werken ondanks dat JS niet ingeschakeld is.
+
