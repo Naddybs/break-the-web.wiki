@@ -22,6 +22,7 @@ De mobiele versie van Pinterest behaalde een performance score van 26, heel laag
 <img width="902" alt="Schermafbeelding 2024-04-19 om 00 50 52" src="https://github.com/Naddybs/break-the-web/assets/144009698/662f2351-40b2-4585-a516-b95446aa4ea8">
 
 ### Performance:
+
 **First Contentful Paint(FCP):** Het duurde 2,2 seconden voordat de eerste inhoud op het scherm verscheen nadat de website was geladen.
 
 **Largest Contentful Paint(LCP):** Het duurde 4,7 seconden voordat het grootste stuk inhoud op het scherm verscheen.
@@ -30,7 +31,7 @@ De mobiele versie van Pinterest behaalde een performance score van 26, heel laag
 
 **Cumulative Layout Shift(CLS):** Er waren 0 onverwachte layout shifts
 
-`Speed Index:` De totale snelheidsindex van de pagina was 4,5 seconden. Dit is beter dan de mobiele versie.
+**Speed Index:** De totale snelheidsindex van de pagina was 4,5 seconden. Dit is beter dan de mobiele versie.
 
 ## Conclusie resultaten:
 Het is interessant om te zien dat de performance op mobiel en desktop verschillen. Desktops hebben namelijk vaker snellere internetverbindingen en zijn krachtigere apparaten. Over het algemeen laden de webpagina's langzamer op mobiele apparaten. Op mobiel was gebleken dat het bvb langer duurde voordat de eerste inhoud op het scherm verscheen (FCP) en het grootste stuk inhoud werd geladen (LCP), vergeleken met de desktop.
