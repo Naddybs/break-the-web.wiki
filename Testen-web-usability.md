@@ -22,13 +22,13 @@ De mobiele versie van Pinterest behaalde een performance score van 26, heel laag
 <img width="902" alt="Schermafbeelding 2024-04-19 om 00 50 52" src="https://github.com/Naddybs/break-the-web/assets/144009698/662f2351-40b2-4585-a516-b95446aa4ea8">
 
 ### Performance:
-**First Contentful Paint(FCP): ** Het duurde 2,2 seconden voordat de eerste inhoud op het scherm verscheen nadat de website was geladen.
+**First Contentful Paint(FCP):** Het duurde 2,2 seconden voordat de eerste inhoud op het scherm verscheen nadat de website was geladen.
 
 **Largest Contentful Paint(LCP):** Het duurde 4,7 seconden voordat het grootste stuk inhoud op het scherm verscheen.
 
 **Total Blocking Time(TBT):** De tijd dat de browser werd geblokkeerd door taken van hoge prioriteit was in totaal 1.540 milliseconden.
 
-**Cumulative Layout Shift(CLS): **Er waren 0 onverwachte layout shifts
+**Cumulative Layout Shift(CLS):** Er waren 0 onverwachte layout shifts
 
 `Speed Index:` De totale snelheidsindex van de pagina was 4,5 seconden. Dit is beter dan de mobiele versie.
 
