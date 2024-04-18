@@ -48,4 +48,10 @@ _Om de performance van beide te verbeteren kunnen er een paar stappen worden ond
 - gebruik van caching, desktop computers hebben vaak meer opslagruimte. hierdoor kan je statische bronnen zoals css en js opslaan in de cache van de browser. Dit vermindert de laadtijd voor gebruikers die de site opnieuw bezoeken.
 - Je kan afbeeldingen en media van hogere kwalitwit gebruiken zonder dat het ten koste gaat van de laadtijd of performance.
 
+## Diagnostische gegevens geresulteerd uit de testen (mobiel & desktop)
+<img width="959" alt="Schermafbeelding 2024-04-19 om 01 27 33" src="https://github.com/Naddybs/break-the-web/assets/144009698/2bb75e3a-358b-4b1c-b9f5-dd7fbf23135f">
+
+<img width="954" alt="Schermafbeelding 2024-04-19 om 01 27 01" src="https://github.com/Naddybs/break-the-web/assets/144009698/16c64007-9969-440b-a075-c86de0269558">
+
+
 
