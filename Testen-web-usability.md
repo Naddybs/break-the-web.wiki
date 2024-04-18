@@ -32,5 +32,16 @@ De mobiele versie van Pinterest behaalde een performance score van 26, heel laag
 
 `Speed Index:` De totale snelheidsindex van de pagina was 4,5 seconden. Dit is beter dan de mobiele versie.
 
+## Conclusie resultaten:
+Het is interessant om te zien dat de performance op mobiel en desktop verschillen. Desktops hebben namelijk vaker snellere internetverbindingen en zijn krachtigere apparaten. Over het algemeen laden de webpagina's langzamer op mobiele apparaten. Op mobiel was gebleken dat het bvb langer duurde voordat de eerste inhoud op het scherm verscheen (FCP) en het grootste stuk inhoud werd geladen (LCP), vergeleken met de desktop.
+
+Om de performance van beide te verbeteren kunnen er een paar stappen worden ondernomen. Voor mobiel kan je:
+- Afbeeldingen optimaliseren (https://imageoptim.com/mac) voor een snellere laadtijd
+- Onnodige JS code te minimaliseren of verwijderen
+- Lazy loading implementeren om alleen de zichtbare inhoud naarmate je scrollt direct te laden.
+
+Voor desktop kan je:
+- gebruik van caching, desktop computers hebben vaak meer opslagruimte. hierdoor kan je statische bronnen zoals css en js opslaan in de cache van de browser. Dit vermindert de laadtijd voor gebruikers die de site opnieuw bezoeken.
+- Je kan afbeeldingen en media van hogere kwalitwit gebruiken zonder dat het ten koste gaat van de laadtijd of performance.
 
 
