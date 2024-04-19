@@ -1,6 +1,8 @@
 # Testen web usability kleuren en contrasten
 Kleuren zijn belangrijk voor websites, niet alleen voor het ontwerp maar ook voor toegankelijkheid. Kleurenblindheid kan de gebruikerservaring beïnvloeden. In deze testfase bekijk ik hoe Pinterest omgaat met kleuren en contrasten, vooral voor gebruikers met kleurenblindheid.
 
+https://emble.nl/artikelen/kleuronafhankelijk-ontwerp
+
 ### Technieken voor kleuren en contrasten om de UX te verbeteren
 <details>
 
