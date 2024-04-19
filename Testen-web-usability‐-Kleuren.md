@@ -13,7 +13,7 @@ Kleuren zijn belangrijk voor websites, niet alleen voor het ontwerp maar ook voo
 ***
 
 ## Testen met color blindly
-Om te testen hoe Pinterest eruitziet voor gebruikers met kleurenblindheid, heb ik de chrome extensie color blindly gebruikt. (https://chromewebstore.google.com/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg)
+Om te testen hoe Pinterest eruitziet voor gebruikers met kleurenblindheid, heb ik de chrome extensie color blindly gebruikt. https://chromewebstore.google.com/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg
 
 <img width="1440" alt="Schermafbeelding 2024-04-19 om 02 46 08" src="https://github.com/Naddybs/break-the-web/assets/144009698/d04a4ba7-0657-496e-997b-2640b19200a5">
 
