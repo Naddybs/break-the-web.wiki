@@ -22,3 +22,16 @@ Het gebruik van responsieve afbeeldingen zorgt ervoor dat afbeeldingen worden ge
 
 </details>
 
+
+***
+
+## Testen van afbeeldingen op Pinterest
+Voor deze test heb ik weer de instellingen van mijn webbrowser aangepast om afbeeldingen niet te laden en vervolgens de website Pinterest bezocht. Hierdoor wilde ik zien hoe Pinterest eruit zou zien en zou functioneren zonder afbeeldingen.
+<img width="600" alt="Schermafbeelding 2024-04-19 om 02 24 56" src="https://github.com/Naddybs/break-the-web/assets/144009698/f7a4a430-903f-48b3-828f-834ec6246ad7">
+
+
+### Resultaten
+Zonder afbeeldingen geladen, zag ik dat Pinterest nog steeds functioneerde, maar de belangrijkste visuele inhoud ontbrak. In plaats van afbeeldingen zag ik kleuren en kleine pictogrammen die aangaven dat er een afbeelding ontbrak. Ook de profielfoto's werden niet weergegeven. Er was geen alternatieve tekst beschikbaar om de ontbrekende afbeeldingen te beschrijven.
+
+<img width="800" alt="Schermafbeelding 2024-04-19 om 02 11 31" src="https://github.com/Naddybs/break-the-web/assets/144009698/4072de38-940e-4d72-a4bd-1c4f4eae03d8">
+
