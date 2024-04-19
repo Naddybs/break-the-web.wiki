@@ -21,12 +21,12 @@ Met js kan je form validation uitvoeren. Hierdoor kunne gebruikers direct feedba
 ## Testen JS functionaliteit op Pinterest
 Voor mijn test heb ik JS uitgeschakeld in de instellingen van mijn webbrowser en de website Pinterest bezocht. Hierdoor wilde ik zien hoe Pinterest en zijn functionaliteiten zouden reageren zonder JavaScript.
 
-<img width="742" alt="Schermafbeelding 2024-04-19 om 02 02 04" src="https://github.com/Naddybs/break-the-web/assets/144009698/777d8fb2-3e0f-4e45-9fdc-c68c8580ae41">
+<img width="500" alt="Schermafbeelding 2024-04-19 om 02 02 04" src="https://github.com/Naddybs/break-the-web/assets/144009698/777d8fb2-3e0f-4e45-9fdc-c68c8580ae41">
 
 ### Resultaten
 Toen JS was uitgeschakeld, merkte ik op dat de hele site niet werd weergegeven. Belangrijke functionaliteiten zoals het scrollen door pins, het openen van afbeeldingen en het gebruik van de zoekfunctie waren niet beschikbaar. Dit kan komen doordat Pinterest sterk afhankelijk is van JS voor het laden van inhoud en het mogelijk maken van interactieve elementen.
 
-<img width="1440" alt="Schermafbeelding 2024-04-19 om 01 58 27" src="https://github.com/Naddybs/break-the-web/assets/144009698/7773d97e-ca2f-4ebd-aede-83ca26ebddf3">
+<img width="600" alt="Schermafbeelding 2024-04-19 om 01 58 27" src="https://github.com/Naddybs/break-the-web/assets/144009698/7773d97e-ca2f-4ebd-aede-83ca26ebddf3">
 
 
 ### Conclusie
