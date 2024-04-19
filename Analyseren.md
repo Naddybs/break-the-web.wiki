@@ -36,6 +36,7 @@ Een goede performance is niet alleen belangrijk voor de gebruikerservaring, maar
 
 ## Core web vitals en hun rol in de user experience
 [Lees hier meer over in dit artikel](https://web.dev/articles/vitals)
+
 Core web vitals zijn een set van specifieke gebruikersgerichte performance indicatoren die door google zijn gedefinieerd, en die de gebruikerservaring van een website meten. Het zijn dus eigenlijk metingen die laten zien hoe snel een website laadt, hoe snel je ermee kunt werken en hoe stabiel de pagina is tijdens het gebruik.
 
 Er zijn 4 belangrijke metingen (vitals):
