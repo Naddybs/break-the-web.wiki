@@ -63,6 +63,8 @@ Een efficiente render tree construction is belangrijk omdat het bijdraagt aan ee
 ##  Verbeteren van de render tree construction
 Om de RTC te verbeteren en de performance van de website te optimaliseren, kan je een paar dingen doen:
 
+[Lees hier meer over in dit artikel](https://www.codemotion.com/magazine/frontend/web-developer/advanced-web-performance-optimization/)
+
 ### Verbteren van prestaties in de core functionality met code:
 Om de peformance van de core functionality van je website te verbeteren, kun je verschillende technieken gebruiken:
 
@@ -89,7 +91,7 @@ Stel je website bevat veel statische bronnen, zoals CSS bestanden, JS bestanden 
 * Dit kan je doen door caching headers in te stellen op je server
 https://quasar.dev/quasar-cli-webpack/lazy-loading/
 
-https://www.codemotion.com/magazine/frontend/web-developer/advanced-web-performance-optimization/
+
 
 
 
