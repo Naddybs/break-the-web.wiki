@@ -42,3 +42,8 @@ Zonder afbeeldingen geladen, zag ik dat Pinterest nog steeds functioneerde, maar
 
 ### Conclusie
 Het uitschakelen van het laden van afbeeldingen had invloed op de visuele inhoud en gebruikerservaring van Pinterest. Het benadrukt het belang van goed gebruik van afbeeldingen. Het optimaliseren van afbeeldingen en het toevoegen van alternatieve tekst zijn belangrijke technieken voor een betere gebruikerservaring, vooral voor gebruikers met beperkte toegang tot visuele inhoud.
+
+### Oplossingen?
+* Het gebruiken van alt teksten en beschrijvende titels voor afbeeldingen, zodat de gebruikers begrijpen waar de afbeelding over gaat, ondanks dat ze het niet kunnen zien.
+
+* Waarschuw meldingen, gebruikers informeren over langzame laadtijden van afbeeldingen en sugessties bieden om de ervaring te verbeteren. Bvb doormiddel van waarschuwingsberichten of tips.
