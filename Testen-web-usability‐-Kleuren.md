@@ -33,6 +33,8 @@ Pinterest maakt goed gebruik van kleuren en contrasten om een goede UX te bieden
 
 <img width="1432" alt="Schermafbeelding 2024-04-19 om 02 44 41" src="https://github.com/Naddybs/break-the-web/assets/144009698/27901467-d349-45d2-8f02-1d252be78bdb">
 
-*
+* Hier is nog een voorbeeld van een goede contrast ratio. Je ziet duidelijk dat de bewaren knop naar voren springt, en je ziet een hover als je op een pin hovert zodat je weet dat je erop kan klikken. Zelfs als je geen kleuren kan zien.
 
 <img width="1440" alt="Schermafbeelding 2024-04-19 om 02 45 48" src="https://github.com/Naddybs/break-the-web/assets/144009698/f0700098-244a-474d-92f2-ffda94cdf6d1">
+
+*
