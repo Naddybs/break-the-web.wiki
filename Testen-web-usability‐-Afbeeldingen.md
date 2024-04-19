@@ -8,6 +8,8 @@ Afbeeldingen zijn belangrijk in de gebruikerservaring van een website Een goede 
 
 Door afbeeldingen te optimaliseren kan je de laadtijd van de pagina verkorten en zo de performance verbeteren. Dit omvat het comprimeren van afbeeldingen, het kiezen van het juiste bestandsformaat en het specificeren van de breedte en hoogte van afbeeldingen in de HTML.
 
+https://imageoptim.com/mac
+
 * ALternatieve teksten:
 
 Het toevoegen van alt tekstdn aan afbeeldingen is belangrijk voor de toegankelijkheid en SEO. Alt teksten zijn beschrijvende teksten voor gebruikers die afbeeldingen niet kunnen zien en zoekmachines om de inhoud van de afbeelding te begrijpen.
@@ -28,7 +30,7 @@ Het gebruik van responsieve afbeeldingen zorgt ervoor dat afbeeldingen worden ge
 ## Testen van afbeeldingen op Pinterest
 Voor deze test heb ik weer de instellingen van mijn webbrowser aangepast om afbeeldingen niet te laden en vervolgens de website Pinterest bezocht. Hierdoor wilde ik zien hoe Pinterest eruit zou zien en zou functioneren zonder afbeeldingen.
 
-<img width="600" alt="Schermafbeelding 2024-04-19 om 02 24 56" src="https://github.com/Naddybs/break-the-web/assets/144009698/0aa8eebc-d8dc-411d-9157-294cf367c229">
+<img width="450" alt="Schermafbeelding 2024-04-19 om 02 24 56" src="https://github.com/Naddybs/break-the-web/assets/144009698/0aa8eebc-d8dc-411d-9157-294cf367c229">
 
 
 
@@ -38,4 +40,5 @@ Zonder afbeeldingen geladen, zag ik dat Pinterest nog steeds functioneerde, maar
 
 <img width="900" alt="Schermafbeelding 2024-04-19 om 02 11 31" src="https://github.com/Naddybs/break-the-web/assets/144009698/084343c1-e679-4d6d-a811-6fca243f754e">
 
-
+### Conclusie
+Het uitschakelen van het laden van afbeeldingen had invloed op de visuele inhoud en gebruikerservaring van Pinterest. Het benadrukt het belang van goed gebruik van afbeeldingen. Het optimaliseren van afbeeldingen en het toevoegen van alternatieve tekst zijn belangrijke technieken voor een betere gebruikerservaring, vooral voor gebruikers met beperkte toegang tot visuele inhoud.
