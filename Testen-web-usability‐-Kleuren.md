@@ -20,10 +20,15 @@ Om te testen hoe Pinterest eruitziet voor gebruikers met kleurenblindheid, heb i
 Hiermee kon ik de website bekijken met een aangepaste kleurenfilter om te controleren hoe goed de kleuren en contrasten werkten voor gebruikers met kleurenblindheid.
 
 ### Pinterests gebruik van kleuren en contrasten:
+Pinterest maakt goed gebruik van kleuren en contrasten om een goede UX te bieden, zelfs voor gebruikers met kleurenblindheid. Zelfs als bepaalde kleuren worden uitgeschakeld of gewijzigd door de extensie, blijdt de site duidelijk en gemakkelijk te navigeren.
+
 
 <img width="1440" alt="Schermafbeelding 2024-04-19 om 02 41 53" src="https://github.com/Naddybs/break-the-web/assets/144009698/ccd552df-35b7-4d3b-a62d-1bc7ca8b13d8">
+* Belangrijke elementen zoals de zoekbalk en knoppen zijn goed gecontrasteerd tegen de achtergrond. Ook zie je zelfs een kader om de zoekbalk heen en een soort hover om de verwijder knop.
 
 <img width="1440" alt="Schermafbeelding 2024-04-19 om 02 43 29" src="https://github.com/Naddybs/break-the-web/assets/144009698/154420a1-607e-4461-a490-fdc137486c8a">
+
+
 
 <img width="1432" alt="Schermafbeelding 2024-04-19 om 02 44 41" src="https://github.com/Naddybs/break-the-web/assets/144009698/27901467-d349-45d2-8f02-1d252be78bdb">
 
