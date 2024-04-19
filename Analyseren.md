@@ -70,12 +70,14 @@ Om de peformance van de core functionality van je website te verbeteren, kun je 
 <details><summary>Wat is het?</summary>
 Als je veel afbeeldingen op je website hebt, kun je lazy loading implementeren. Met Lazy loading hoef je niet Alle afbeeldingen tegelijk te laden wanneer de pagina wordt geladen. In plaats daarvan worden de afbeeldingen pas geladen wanneer ze in het zichtbare deel van de pagina komen. Hierdoor wordt de laadtijd verkort, omdat dus alleen de afbeeldingen die momenteel nodig zijn worden geladen.
 </details>
+
 * Dit kan je doen door  het HTML attribuut `loading=“Lazy”` toe te voegen aan je img tags.
 
 `2. Code splitting: `
 <details><summary>Wat is het?</summary>
 Stel dat je een grote JS codebase hebt die alle functies van je website bevat. Elke keer dat een gebruiker je website bezoekt, moet de browser de volledige JS code downloaden, ook als er maar een deel nodig is. Met code splitsing kan je je JS code opsplitsen in kleinere modules die alleen worden geladen wanneer ze nodig zijn. Op deze manier wordt de laadtijd van je website verkort omdat alleen de relevante code wordt gedownload. 
 </details>
+
 * Dit kan je doen door tools zoals, `Webpack `dat automatisch code splitsing kan toepassen op je JS.
 
 
@@ -83,6 +85,7 @@ Stel dat je een grote JS codebase hebt die alle functies van je website bevat. E
 <details><summary>Wat is het?</summary>
 Stel je website bevat veel statische bronnen, zoals CSS bestanden, JS bestanden en afbeeldingen. Telkens wanneer een gebruiker je website bezoekt, moeten deze bronnen worden gedownload vanaf de server, zelfs al zijn ze niet gewijzigd sinds het laatste bezoek. Met caching kunnen deze bronnen worden opgeslagen in de cache van de browser van de gebruiker, zodat ze niet telkens opnieuw hoeven te worden gedownload bij elk bezoek aan de website. 
 </details>
+
 * Dit kan je doen door caching headers in te stellen op je server
 https://quasar.dev/quasar-cli-webpack/lazy-loading/
 
@@ -90,6 +93,4 @@ https://www.codemotion.com/magazine/frontend/web-developer/advanced-web-performa
 
 
 
-
-Kleur: https://emble.nl/artikelen/kleuronafhankelijk-ontwerp
 
